@@ -68,24 +68,6 @@
   };
 
   behaviors {
-    lm: layer_mods {
-      compatible = "zmk,behavior-hold-tap";
-      label = "LAYER_MODS";
-      #binding-cells = <2>;
-      tapping-term-ms = <200>;
-      flavor = "balanced";
-      bindings = <&lt>, <&to>;
-      retro-tap;
-    };
-    hl: homerow_layers {
-      compatible = "zmk,behavior-hold-tap";
-      label = "HOMEROW_LAYERS";
-      #binding-cells = <2>;
-      tapping-term-ms = <200>;
-      quick-tap-ms = <0>;
-      flavor = "hold-preferred";
-      bindings = <&kp>, <&to>;
-    };
     hs: hold_shift {
       compatible = "zmk,behavior-hold-tap";
       label = "SHIFT_KEY";
@@ -217,7 +199,7 @@
       // ╭───────────────┬──────────────┬────────────────┬──────────────────┬──────────────╮   ╭─────────────────┬─────────────┬─────────────┬─────────────┬──────────────╮
            &kp C_PREV      &kp C_PP       &lt SYS C_NEXT   &kp C_VOL_DN       &kp C_VOL_UP       &kp KP_DIVIDE     &kp N7        &lt SYS N8    &kp N9        &kp KP_MINUS
       // ├───────────────┼──────────────┼────────────────┼──────────────────┼──────────────┤   ├─────────────────┼─────────────┼─────────────┼─────────────┼──────────────┤
-           &td LCTRL TAB   &lt SYS LALT   &lt NAV C_MUTE   &hl LSHFT QWERTY   &none              &kp KP_MULTIPLY   &kp N4        &lt NAV N5    &lt SYM N6    &kp KP_PLUS
+           &td LCTRL TAB   &lt SYS LALT   &lt NAV C_MUTE   &kp LSHFT          &none              &kp KP_MULTIPLY   &kp N4        &lt NAV N5    &lt SYM N6    &kp KP_PLUS
       // ├───────────────┼──────────────┼────────────────┼──────────────────┼──────────────┤   ├─────────────────┼─────────────┼─────────────┼─────────────┼──────────────┤
            &td LALT LGUI   &none          &none            &none              &none              &kp N0            &kp N1        &kp N2        &kp N3        &kp RET
       // ╰───────────────┴──────────────┼────────────────┼──────────────────┼──────────────┤   ├─────────────────┼─────────────┼─────────────┼─────────────┴──────────────╯
