@@ -1,12 +1,13 @@
 file_format: "1"
-id: ergogami
-name: Ergogami Keyboard 
+id: ergogami_v2
+name: Ergogami v2
 type: shield
 url: https://github.com/or-agami/zmk-config-ergogami
 requires: [pro_micro]
 exposes: [i2c_oled]
 features:
   - keys
+  - studio
 siblings:
   - ergogami_v2_left
   - ergogami_v2_right

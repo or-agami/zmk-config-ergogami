@@ -80,7 +80,7 @@
       label = "HOMEROW_LAYERS";
       #binding-cells = <2>;
       tapping-term-ms = <200>;
-      quick_tap_ms = <0>;
+      quick-tap-ms = <0>;
       flavor = "hold-preferred";
       bindings = <&kp>, <&to>;
     };
@@ -89,7 +89,7 @@
       label = "SHIFT_KEY";
       #binding-cells = <2>;
       tapping-term-ms = <160>;
-      quick_tap_ms = <0>;
+      quick-tap-ms = <0>;
       flavor = "hold-preferred";
       bindings = <&kp>, <&kp>;
       retro-tap;
@@ -99,7 +99,7 @@
       label = "TAPDANCE";
       #binding-cells = <2>;
       tapping-term-ms = <190>;
-      quick_tap_ms = <0>;
+      quick-tap-ms = <0>;
       flavor = "tap-preferred";
       bindings = <&kp>, <&kp>;
       retro-tap;
@@ -116,7 +116,7 @@
   keymap {
     compatible = "zmk,keymap";
     qwerty {
-      label = "QWERTY";
+      display-name = "QWERTY";
       bindings = <
    // ╭─────────────┬─────────────┬─────────────┬─────────────┬───────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬────────────────╮
         &kp Q         &kp W         &lt SYS E     &kp R         &kp T               &kp Y         &kp U         &lt SYS I     &kp O         &kp P
@@ -131,7 +131,7 @@
     };
 
     num {
-      label = "NUM";
+      display-name = "NUM";
       bindings = <
    // ╭───────────────┬──────────────┬────────────────┬──────────────────┬───────────────╮   ╭─────────────────┬──────────────┬─────────────┬─────────────┬──────────────╮
         &kp C_PREV      &kp C_PP       &lt SYS C_NEXT   &kp C_VOL_DN       &kp C_VOL_UP        &kp KP_DIVIDE     &kp N7         &lt SYS N8    &kp N9        &kp KP_MINUS
@@ -146,7 +146,7 @@
     };
 
     sym {
-      label = "SYM";
+      display-name = "SYM";
       bindings = <
    // ╭─────────────┬─────────────┬─────────────┬────────────────┬───────────────╮   ╭─────────────┬────────────────┬─────────────┬─────────────┬─────────────╮
         &kp N1        &kp N2        &kp N3        &kp N4           &kp N5              &kp N6        &kp N7           &kp N8        &kp N9        &kp N0
@@ -161,7 +161,7 @@
     };
 		
     nav {
-      label = "NAV";
+      display-name = "NAV";
       bindings = <
    // ╭─────────────┬─────────────┬─────────────┬─────────────┬───────────────╮   ╭─────────────┬──────────────────┬─────────────────┬──────────────────┬─────────────╮
         &kp ESC       &kp LG(TAB)   &kp LA(TAB)   &kp LC(Z)     &kp LC(Y)           &none         &kp HOME           &kp UP            &kp END            &kp PG_UP
@@ -176,7 +176,7 @@
     };
 
     sys {
-      label = "SYS";
+      display-name = "SYS";
       bindings = <
    // ╭─────────────┬─────────────────┬─────────────┬─────────────┬───────────────╮   ╭─────────────┬──────────────┬─────────────┬─────────────┬──────────────╮
         &kp ESC       &none             &none         &kp C_SLEEP   &kp C_PWR           &none         &kp F7         &kp F8        &kp F9        &kp F12
@@ -191,7 +191,7 @@
     };
 
     bt {
-      label = "BT";
+      display-name = "BT";
       bindings = <
    // ╭──────────────┬──────────────┬──────────────┬──────────────┬─────────────╮   ╭─────────────┬─────────────┬─────────────┬─────────────┬─────────────╮
         &bt BT_SEL 0   &bt BT_SEL 1   &bt BT_SEL 2   &bt BT_SEL 3   &none             &none         &none         &none         &none         &none
@@ -200,7 +200,7 @@
    // ├──────────────┼──────────────┼──────────────┼──────────────┼─────────────┤   ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
         &out OUT_USB   &out OUT_BLE   &none          &none          &bt BT_CLR        &none         &none         &none         &none         &none
    // ╰──────────────┴──────────────┴──────────────┴──────────────┼─────────────┤   ├─────────────┼─────────────┴─────────────┴─────────────┴─────────────╯
-                                                                    &none             &none
+                                                                    &none             &studio_unlock
    //                                                             ╰─────────────╯   ╰─────────────╯
       >;
     };
