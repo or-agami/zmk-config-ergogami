@@ -1,6 +1,6 @@
 file_format: "1"
 id: ergogami
-name: Ergogami Keyboard 
+name: Ergogami
 type: shield
 url: https://github.com/or-agami/zmk-config-ergogami
 requires: [pro_micro]
